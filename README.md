@@ -1,0 +1,2 @@
+# common-sense
+常识
